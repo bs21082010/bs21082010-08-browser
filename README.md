@@ -8,6 +8,9 @@ A tiny browser that fetches HTML, parses a safe subset, and renders readable tex
 - **Category:** University-grade mini systems project
 - **Language:** Python 3
 
+## GitHub repository
+https://github.com/bs21082010/bs21082010-08-browser
+
 ## Repository structure
 - Source code: `browser.py`
 - `run.sh` / `test.sh` — executable entrypoints
