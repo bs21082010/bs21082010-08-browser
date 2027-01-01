@@ -6,13 +6,13 @@ A tiny browser that fetches HTML, parses a safe subset, and renders readable tex
 - **Author:** bs21082010
 - **Project ID:** 08-browser
 - **Category:** University-grade mini systems project
-- **Language:** Python 3
+- **Language:** C# / .NET 10
 
 ## GitHub repository
 https://github.com/bs21082010/bs21082010-08-browser
 
 ## Repository structure
-- Source code: `browser.py`
+- Source code: `Program.cs` (+ `Project.csproj`)
 - `run.sh` / `test.sh` — executable entrypoints
 - `Makefile` — `make run`, `make test`
 - `docs/REPORT.md` — design report (problem, design, testing)
@@ -31,7 +31,7 @@ make test
 ```
 
 ## Requirements
-- Python 3.10+
+- .NET 10 SDK
 
 ## Notes
 - Educational implementation focused on clarity and core concepts.
